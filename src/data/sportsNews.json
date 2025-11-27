@@ -1,0 +1,369 @@
+{
+  "status": "success",
+  "totalResults": 4,
+  "articles": [
+     {
+      "id": 201,
+      "title": "India Clinches Historic Test Series Victory Overseas",
+      "category": "sports",
+      "description": "The Indian cricket team has secured a historic Test series win on foreign soil after a thrilling final match performance. Bowlers delivered exceptional spells under pressure conditions. Fans celebrated across the country as India rose to the top of the Test rankings. Experts called this series one of India’s finest overseas achievements. Former cricketers praised the team’s resilience and strategic planning.",
+      "image": "https://images.unsplash.com/photo-1545665277-5937489579f2",
+      "source": "BCCI",
+      "content": "India has recorded one of its most iconic victories in Test cricket history by winning a hard-fought series overseas. The final match turned into a classic as India defended a modest total with outstanding bowling performances under swinging, overcast conditions. Seamers exploited the pitch perfectly, while spinners delivered match-winning breakthroughs at crucial moments. Batting contributions from the middle order proved vital in setting a competitive target. Cricket fans flooded social media with celebrations, hailing the return of India’s dominance in Test cricket. Experts highlighted the team’s mental strength, superior fitness levels, and adaptability on foreign pitches. Former captains praised the coaching staff for effective squad rotation and accurate match planning. The win also lifted India to the No. 1 position in the ICC Test rankings. Young players showcased exceptional maturity, raising confidence about future overseas tours. The series victory is expected to inspire a new generation of Indian cricketers."
+    },
+
+    {
+      "id": 202,
+      "title": "Star Footballer Breaks All-Time Goal Scoring Record",
+      "category": "sports",
+      "description": "A global football sensation has broken the long-standing world record for most career goals. Fans witnessed the milestone during a high-voltage league match. Clubs and legends across the world congratulated him. Analysts say his fitness and longevity are unmatched. The achievement sparked celebrations globally.",
+      "image": "https://images.unsplash.com/photo-1600672183226-74b5a48de6f5",
+      "source": "FIFA",
+      "content": "Football history was rewritten as one of the world’s greatest strikers surpassed the all-time record for career goals. The milestone occurred during an intense league clash that saw packed stadiums and millions watching live broadcasts. The goal came through a swift counter-attack, showcasing the striker’s trademark speed, precision, and positioning. Football legends, former teammates, and rival clubs flooded social media with tributes. Analysts attribute his extraordinary success to rigorous discipline, peak physical conditioning, and relentless work ethic spanning over two decades. Fans celebrated globally, lighting fireworks and trending hashtags in honor of the achievement. Sports scientists believe his longevity will serve as a blueprint for future athletes aiming for long careers. Clubs are already planning tributes and exhibitions to commemorate the record-breaking moment."
+    },
+
+    {
+      "id": 203,
+      "title": "Indian Hockey Team Qualifies for Olympics With Dominant Performance",
+      "category": "sports",
+      "description": "The Indian hockey team has officially qualified for the upcoming Olympic Games after delivering a dominant display in the qualification tournament. Their attacking style overwhelmed opponents. Coaches praised the players’ discipline and teamwork. Fans are hopeful for a medal-winning run.",
+      "image": "https://images.unsplash.com/photo-1566577739112-5180d4bf50d7",
+      "source": "Hockey India",
+      "content": "Indian hockey fans celebrated as the national team secured a convincing qualification for the Olympic Games. The squad showcased exceptional skill, scoring incisive field goals and executing well-coordinated penalty-corner strategies. Their defense remained rock solid throughout the tournament, conceding very few goals. Coaches praised the team’s improved fitness, coordination, and tactical discipline. The victory has reignited hopes of India reclaiming its historic glory in the sport. Analysts say the team now has the perfect mix of experienced veterans and promising youngsters. The qualification also boosts India’s overall Olympic preparation strategy, with support staff focusing on specialized training camps and international friendlies. Fans believe this squad has the potential to secure a podium finish."
+    },
+
+    {
+      "id": 204,
+      "title": "Tennis Prodigy Wins First Grand Slam Title at Just 18",
+      "category": "sports",
+      "description": "An 18-year-old tennis star has stunned the world by winning his first Grand Slam title. The young athlete displayed exceptional mental toughness. Tennis icons congratulated him after the historic win. Analysts say a new era in tennis has begun. Fans celebrated his meteoric rise.",
+      "image": "https://images.unsplash.com/photo-1505666287802-931dc83948e8",
+      "source": "ATP Tour",
+      "content": "In a remarkable breakthrough moment for world tennis, an 18-year-old rising star has captured his first Grand Slam championship. The youngster defeated several seasoned opponents with powerful serves, lightning-fast footwork, and remarkable on-court composure. Experts note that despite his age, he demonstrated tactical awareness and emotional control rarely seen in players this young. Former champions praised him for his fearless gameplay and resilience during high-pressure tiebreak situations. Sports analysts believe this victory marks the beginning of a new generation in men’s tennis. Fans worldwide celebrated by sharing videos, edits, and congratulatory messages across social media. Sponsors are already lining up major endorsement deals, recognizing his immense future potential. Tennis academies predict a surge in youth enrollment inspired by his achievement."
+    },
+
+    {
+      "id": 205,
+      "title": "Indian Badminton Duo Wins Gold at International Championship",
+      "category": "sports",
+      "description": "India’s top badminton doubles pair clinched gold at a prestigious international tournament. Their quick reflexes and synchronised movements impressed experts. The win strengthens India’s position in global badminton rankings. Fans and coaches praised the athletes for their hard work. Training for upcoming events begins soon.",
+      "image": "https://images.unsplash.com/photo-1521412644187-c49fa049e84d",
+      "source": "BWF",
+      "content": "India’s badminton fans erupted in joy as the nation’s star doubles pair clinched a historic gold medal at an international championship. Their aggressive smashes, flawless coordination, and consistent net play were key factors behind their triumph. The duo demonstrated exceptional teamwork, often anticipating each other's movements with perfect timing. Coaches praised their improved agility, stamina, and tactical maturity. This victory has boosted India’s global ranking and placed the pair among the top contenders for major tournaments including the World Championships and Olympics. Fans celebrated across social media, expressing pride and excitement for the future. The players have already begun their training schedule for upcoming tournaments under the guidance of elite coaches."
+    },
+
+    {
+      "id": 206,
+      "title": "World’s Fastest Sprinter Sets New 100m Record",
+      "category": "sports",
+      "description": "The athletics world is buzzing as the world’s fastest sprinter clocked a new record time in the 100m event. Spectators witnessed an electrifying sprint finish. Coaches say his explosive strength contributed to the achievement. Legends of the sport congratulated him. The event trended globally.",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "source": "World Athletics",
+      "content": "Track and field fans witnessed history as the world’s fastest sprinter shattered the existing 100m world record in a sensational performance. The athlete exploded out of the starting blocks, maintaining exceptional stride frequency and unmatched acceleration. Coaches attribute the success to revolutionary training methods focusing on muscle elasticity, neuromuscular coordination, and high-resistance sprint drills. The stadium erupted as he crossed the finish line, with commentators calling it one of the greatest moments in athletics history. The achievement quickly went viral across social media platforms, inspiring millions of young athletes. Sports scientists say this new benchmark will redefine sprint training philosophies around the world."
+    },
+
+    {
+      "id": 207,
+      "title": "India Wins Gold in Kabaddi World Cup Final",
+      "category": "sports",
+      "description": "India has secured gold at the Kabaddi World Cup after a fierce final battle. The team dominated with strong raids and powerful defense. Fans filled the stadium with chants and celebrations. Coaches praised the team's discipline and teamwork. Kabaddi experts say this is India’s finest performance in years.",
+      "image": "https://images.unsplash.com/photo-1587304593534-0508555fadb3",
+      "source": "Pro Kabaddi Board",
+      "content": "India reaffirmed its dominance in kabaddi by winning the World Cup final in a thrilling match filled with intense raids and rock-solid defensive plays. The raiders executed multiple super-raids, while defenders coordinated perfectly to trap opponents with strong tackles. Coaches highlighted the team’s discipline and consistent mental focus throughout the tournament. Fans celebrated inside and outside the stadium, waving flags and chanting slogans. Analysts say this victory will further boost the popularity of kabaddi worldwide, especially with growing interest in the sport in countries like Iran, South Korea, and Kenya. The Indian team dedicated the win to supporters and pledged to continue their winning streak."
+    },
+
+    {
+      "id": 208,
+      "title": "Young Indian Archer Wins Silver in World Archery Championship",
+      "category": "sports",
+      "description": "A young Indian archer has earned silver at the World Archery Championship. The athlete impressed judges with accuracy and composure. Archery academies across India celebrated the accomplishment. Coaches believe the youngster has the potential for future Olympic success. The performance inspired many young athletes.",
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+      "source": "World Archery",
+      "content": "India’s rising star in archery delivered a stunning performance at the World Archery Championship, finishing with a silver medal after a closely contested final. The athlete displayed remarkable control, achieving near-perfect shots even under intense competitive pressure. Coaches praised the young archer’s confidence, focus, and exceptional training routine. Academies across India celebrated the achievement, noting that the performance is a major boost for India’s Olympic prospects. Sports analysts believe the youngster has the potential to become one of the top archers in the world. Fans expressed admiration and shared motivational messages across social media platforms."
+    },
+
+    {
+      "id": 209,
+      "title": "India’s Wrestling Team Shines With Multiple International Medals",
+      "category": "sports",
+      "description": "Indian wrestlers earned multiple medals at a major international championship. Their strength, technique, and determination impressed experts. Coaches say the team has improved significantly in fitness. Fans celebrated their success online. Preparations for next tournaments are already in progress.",
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+      "source": "Wrestling Federation of India",
+      "content": "India’s wrestling contingent delivered an incredible performance at an international championship, earning medals across multiple weight categories. The athletes showcased superior strength, tactical precision, and unmatched resilience throughout the tournament. Coaches highlighted significant improvements in stamina, grip techniques, and match strategies. Wrestlers credited their success to intense training camps, physiotherapy programs, and mental conditioning sessions. Fans across India celebrated their achievements, expressing pride and optimism for future tournaments. The federation has already started preparations for upcoming global events, aiming for even greater success."
+    },
+
+    {
+      "id": 210,
+      "title": "Cricket League Introduces New AI-Driven Decision Review Technology",
+      "category": "sports",
+      "description": "A major cricket league has introduced advanced AI-powered decision review technology. The system improves LBW accuracy and edge detection. Umpires welcomed the upgrade. Fans praised the innovation for enhancing fairness. Experts predict this will transform the future of cricket umpiring.",
+      "image": "https://images.unsplash.com/photo-1545665277-5937489579f2",
+      "source": "ICC",
+      "content": "Cricket technology has taken a significant leap as leagues adopt AI-driven DRS tools that enhance accuracy in LBW calls, edge detection, and ball trajectory predictions. Unlike traditional systems, the new AI engine processes high-frame-rate footage and real-time sensor data, minimizing umpiring errors. Umpires praised the technology for improving decision-making confidence. Fans appreciate the fairness it brings to the game, especially in tight match situations. Experts believe AI-enhanced umpiring will eventually become a global standard across all cricket formats. Teams are attending special workshops to understand advanced review procedures ahead of major tournaments."
+    },
+
+    {
+      "id": 211,
+      "title": "India’s Table Tennis Team Secures Historic Victory in Asian Championship",
+      "category": "sports",
+      "description": "India’s table tennis squad clinched a historic win at the Asian Championship. Players showcased exceptional reflexes and tactical brilliance. Coaches praised the team’s discipline. Fans celebrated across the nation. Analysts say this is India’s biggest table tennis achievement in decades.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d",
+      "source": "Asian TT Federation",
+      "content": "India achieved a remarkable victory in the Asian Table Tennis Championship, defeating multiple top-ranked opponents with exceptional gameplay. Players demonstrated lightning-fast reflexes, strategic spin variations, and fearless rallies throughout the tournament. Coaches praised the team’s rigorous practice routines and strong mental conditioning. Sports analysts called this victory India’s most significant table tennis achievement in decades. Fans celebrated across the country, filling social media with videos and congratulatory posts. The team is now focused on preparing for global events, including the World Championships and Olympics."
+    },
+
+    {
+      "id": 212,
+      "title": "Indian Chess Grandmaster Wins Prestigious International Tournament",
+      "category": "sports",
+      "description": "A young Indian grandmaster has won a prestigious global chess tournament. His brilliant strategies impressed world champions. Analysts say he represents India’s growing chess dominance. Fans across India celebrated the victory. Chess academies expect increased enrollments.",
+      "image": "https://images.unsplash.com/photo-1521411572220-64ce3d9924b4",
+      "source": "FIDE",
+      "content": "India’s chess community is celebrating after a rising grandmaster won a prestigious international title by defeating several top-ranked global opponents. The young champion displayed brilliant positional play, deep opening preparation, and exceptional endgame technique. World chess icons praised his creativity and tactical sharpness. Analysts say India’s chess ecosystem is flourishing due to strong coaching programs and early training exposure for children. Fans across the country shared congratulatory posts, expressing pride in the achievement. Chess academies anticipate increased enrollments inspired by the victory."
+    },
+
+    {
+      "id": 213,
+      "title": "India Announces National Youth Sports Talent Hunt Program",
+      "category": "sports",
+      "description": "The Government of India has launched a nationwide talent hunt program to identify young sports prospects. The initiative will cover athletics, badminton, cricket, football, and kabaddi. Coaches will scout talent in rural and urban regions. Sports federations welcomed the move. Training camps begin soon.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "Sports Authority of India",
+      "content": "India is launching a major nationwide youth talent identification program aimed at discovering athletes across sports such as athletics, cricket, football, badminton, wrestling, and kabaddi. The initiative includes district-level scouting, school competitions, and specialized evaluation camps. Coaches and sports scientists will analyze strength, endurance, flexibility, and game-specific skills to shortlist top prospects. Federations praised the initiative, saying it will increase India’s future medal hopes at international events. The program also focuses on providing nutrition support, physiotherapy access, and mentorship to emerging athletes. Training camps are scheduled to begin shortly in multiple states."
+    },
+
+    {
+      "id": 214,
+      "title": "Indian Women’s Cricket Team Wins Asia Cup in Dominant Style",
+      "category": "sports",
+      "description": "The Indian women’s cricket team has won the Asia Cup with a series of convincing victories. Bowlers delivered exceptional spells, and batters showed excellent consistency. The win boosted India’s ICC ranking. Fans and former players praised the squad. Celebrations erupted across the country.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d",
+      "source": "BCCI Women",
+      "content": "India’s women’s cricket team delivered a powerful performance to win the Asia Cup in remarkable fashion. The team outplayed opponents in all departments—batting, bowling, and fielding. Bowlers executed disciplined line-and-length attacks, while batters maintained strong partnerships throughout the tournament. Former cricketers praised the women’s team for their fearless and confident gameplay. Fans across India celebrated the victory with widespread enthusiasm. The win boosted India’s ICC ranking and strengthened confidence ahead of the upcoming World Cup. The Board of Control announced increased investments in women’s cricket development programs following the triumph."
+    },
+
+    {
+      "id": 215,
+      "title": "India’s Shooting Team Wins Multiple Medals at World Cup",
+      "category": "sports",
+      "description": "Indian shooters delivered exceptional performances at the Shooting World Cup, securing multiple medals. Athletes showed remarkable precision and calmness under pressure. Coaches praised their focus. Sports analysts say India is emerging as a global shooting powerhouse.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "ISSF",
+      "content": "India’s shooting contingent impressed at the global World Cup event by winning a collection of medals across rifle, pistol, and shotgun categories. Shooters displayed exceptional precision, maintaining consistency across qualification and final rounds. Coaches highlighted the athletes’ strong mental conditioning and hours of disciplined practice. Sports analysts say India’s increasing success in shooting reflects the country’s growing investment in high-performance training centers. The team's focus now shifts to preparing for upcoming Olympic qualifiers and major championships."
+    },
+
+    {
+      "id": 216,
+      "title": "Indian Football League Introduces VAR Technology Nationwide",
+      "category": "sports",
+      "description": "VAR technology will now be implemented across all matches of India's top football league. Officials say this will ensure fair play. Clubs welcomed the decision. Fans expect fewer controversial decisions. The league aims to follow global best practices in football refereeing.",
+      "image": "https://images.unsplash.com/photo-1506878206813-92402b8ded23",
+      "source": "AIFF",
+      "content": "Indian football has taken a major technological leap forward as the national league introduces Video Assistant Referee (VAR) technology across all matches. VAR will assist referees in making accurate decisions regarding goals, penalties, red cards, and offside rulings. League officials said the technology will bring fairness and transparency to the game. Clubs welcomed the move, stating it will reduce controversial decisions. Fans expect a more professional football experience aligned with global standards. Referees completed multi-week certification programs to prepare for the implementation. The introduction of VAR is expected to boost league credibility and viewer engagement."
+    },
+
+    {
+      "id": 217,
+      "title": "India’s Para-Athletes Shine With Stunning Victories at Global Meet",
+      "category": "sports",
+      "description": "Indian para-athletes delivered inspiring performances, winning several medals at an international championship. Their determination moved audiences worldwide. Coaches praised their hard work. Social media celebrated their achievements. Experts say India’s para-sports ecosystem is improving significantly.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "Para Sports Federation of India",
+      "content": "India’s para-athletes earned global recognition after winning multiple medals at an international championship. Their performances demonstrated exceptional determination, skill, and perseverance. Coaches highlighted the athletes’ commitment despite limited resources and challenging training conditions. The victories sparked nationwide praise, with social media overflowing with emotional tributes. Para-sports experts say India’s infrastructure and training support for differently-abled athletes has improved drastically in recent years. The federation plans to expand rehabilitation facilities, biomechanics labs, and high-performance training centers. The inspiring achievements are expected to encourage more participation in para-sports across the country."
+    },
+
+    {
+      "id": 218,
+      "title": "India Ranked Among World’s Top Fitness and Sports Innovation Hubs",
+      "category": "sports",
+      "description": "India has been recognized globally as one of the top nations in sports innovation. Startups focusing on fitness-tech, smart equipment, and performance analytics grew rapidly. Athletes are using wearable sensors for training. International companies are investing heavily in India.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "Global Sports Report",
+      "content": "India has emerged as a major global player in sports innovation, attracting investments from leading international firms. Startups specializing in fitness sensors, smart sports equipment, performance analytics, and AI-based coaching are expanding rapidly. Professional athletes across cricket, badminton, tennis, and athletics now rely on biomechanics labs and real-time tracking systems for optimized training. Sports academies are adopting VR-based simulations for game strategy analysis. Global companies have partnered with Indian innovators to develop wearable technologies for athletes. Experts say India’s sports-technology ecosystem will continue to flourish due to its engineering talent and growing domestic sports industry."
+    },
+
+    {
+      "id": 219,
+      "title": "India Wins Historic Bronze in Global Gymnastics Championship",
+      "category": "sports",
+      "description": "An Indian gymnast has earned a historic bronze medal at the world championship. Judges praised his technical precision. Gymnastics federations across India celebrated. Coaches say this achievement will inspire future athletes. Fans shared emotional reactions online.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "FIG",
+      "content": "India celebrated a landmark achievement in gymnastics as a young athlete won bronze at the prestigious world championship event. His routine displayed flawless technique, exceptional strength, and remarkable balance. Judges praised his execution, especially in the high-difficulty segments. The Indian gymnastics community cheered the milestone, saying it marks a major turning point for the sport in the country. Fans shared emotional reactions online, expressing pride and admiration. The athlete credited his coaches, physiotherapists, and family for their support. Training for upcoming events will now intensify under the national gymnastics program."
+    },
+
+    {
+      "id": 220,
+      "title": "India’s Marathon Runners Achieve Success in International Races",
+      "category": "sports",
+      "description": "Indian marathon runners finished strongly in multiple international events. Their stamina and discipline impressed coaches. Sports science support improved their results. Fans celebrated their achievements. Experts say these runners are emerging as strong global contenders.",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "source": "World Marathon Federation",
+      "content": "Indian marathon runners delivered outstanding performances at several international events, finishing with competitive timings across tough routes. Their remarkable endurance and disciplined pacing strategies were widely praised. The athletes have been training under specialized sports science programs that include GPS-guided running analytics, nutrition planning, altitude training, and injury-prevention routines. Fans shared congratulatory messages online, expressing pride in the athletes' achievements. Sports analysts believe India’s long-distance running ecosystem is evolving rapidly due to improved coaching and scientific support. The athletes are expected to perform strongly in upcoming marathons worldwide."
+    },
+
+    {
+      "id": 221,
+      "title": "India Hosts International Boxing Championship With Massive Participation",
+      "category": "sports",
+      "description": "India successfully hosted a global boxing championship with athletes from over 50 countries. Fans witnessed intense bouts and high-quality matches. Coaches praised India’s sporting facilities. The event boosted India’s reputation as a global sporting destination.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "AIBA",
+      "content": "India earned global appreciation after hosting a major international boxing championship featuring fighters from more than fifty countries. Spectators enjoyed action-packed bouts showcasing powerful punches, strong defensive techniques, and strategic ring movement. Coaches and officials from various nations praised India’s well-organized event management and world-class sporting facilities. The championship significantly boosted India’s reputation as a global sports destination capable of hosting large-scale competitions. Indian boxers delivered impressive performances, adding to fan excitement and media coverage."
+    },
+
+    {
+      "id": 222,
+      "title": "Indian Swimmers Break National Records at Global Meet",
+      "category": "sports",
+      "description": "Indian swimmers broke multiple national records at a prestigious global swim meet. Their performances highlighted improved conditioning and technique. Coaches praised the swimmers’ dedication. Fans expressed excitement online. Analysts say India’s swimming ecosystem is progressing rapidly.",
+      "image": "https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb",
+      "source": "FINA",
+      "content": "Indian swimmers delivered breakout performances at an international swimming meet, breaking several national records across freestyle, butterfly, and relay events. Their enhanced speed, stroke techniques, and underwater turns attracted praise from global coaches. The swimmers credited their success to scientific training programs, underwater video analysis, and improved pool facilities. Fans expressed excitement across social media, sharing highlights and congratulatory posts. Analysts say India’s swimming infrastructure, though still developing, is improving significantly through government and private investments."
+    },
+
+    {
+      "id": 223,
+      "title": "Esports in India Hits New Milestone With Record Viewership",
+      "category": "sports",
+      "description": "Esports in India has achieved a new milestone as tournaments record massive viewership. Gamers showcased exceptional skill. Sponsors invested heavily in the scene. Youth engagement with esports continues rising. Analysts call it a fast-growing sports category.",
+      "image": "https://images.unsplash.com/photo-1600962815808-15f25e91e1c0",
+      "source": "Esports Federation of India",
+      "content": "India’s esports industry is booming as competitive gaming tournaments attract record-breaking viewership numbers. Players delivered thrilling performances across popular titles like BGMI, Valorant, and FIFA. Sponsors from telecom, fintech, and gaming-accessories sectors invested heavily, recognizing the explosive growth of the esports ecosystem. Analysts say esports is now one of the fastest-growing sports categories among Indian youth. Students, working professionals, and content creators actively participate in gaming leagues. Organizers plan to expand events to more cities and invest in large-scale esports arenas."
+    },
+
+    {
+      "id": 224,
+      "title": "India Wins Gold in Asian Athletics Championship Relay Event",
+      "category": "sports",
+      "description": "India’s relay team delivered a powerful performance to clinch gold at the Asian Athletics Championship. The runners showed excellent teamwork and pace. Coaches praised their coordination. Fans celebrated the dramatic finish. Analysts predict strong future performances.",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "source": "Asian Athletics",
+      "content": "India’s 4×400m relay team captured gold at the Asian Athletics Championship in a thrilling finish. The athletes demonstrated exceptional synergy, maintaining strong baton exchanges and consistent speed across all laps. Coaches praised their disciplined timing and improved sprint endurance. Fans erupted in celebration as India surged ahead in the final stretch. Analysts believe the relay squad has the potential to break continental records in upcoming global events. The athletes credited their success to scientific training, rigorous conditioning, and continuous support from coaches and sports authorities."
+    },
+
+    {
+      "id": 225,
+      "title": "India’s Cricket League Announces Expansion With Two New Teams",
+      "category": "sports",
+      "description": "India’s top cricket league has officially announced expansion, adding two new teams for the upcoming season. Fans reacted with excitement. New cities will participate in the league. Franchise owners welcomed the move. The expansion promises new talent opportunities.",
+      "image": "https://images.unsplash.com/photo-1545665277-5937489579f2",
+      "source": "IPL Governing Council",
+      "content": "India’s premier cricket league is set for a major expansion, adding two new teams that will represent emerging metropolitan hubs. Fans celebrated the announcement, predicting thrilling matchups and new team rivalries. Franchise owners welcomed the decision, saying it will broaden the league’s reach and offer fresh opportunities for young talent. Analysts expect an increase in viewership, sponsorship deals, and overall league revenue. The expansion will also introduce new home stadiums, fan events, and youth cricket programs, further strengthening India’s domestic cricket ecosystem."
+    },
+
+    {
+      "id": 226,
+      "title": "India’s Cyclists Shine With Podium Finishes in International Tour",
+      "category": "sports",
+      "description": "Indian cyclists secured podium finishes at a major international tour. Their stamina and race strategies impressed experts. Coaches say training camps have boosted performance. Fans appreciated their strong showing. Analysts expect cycling to grow in popularity in India.",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "source": "UCI",
+      "content": "Indian cyclists delivered standout performances at a global international cycling tour, achieving podium finishes across multiple stages. Their improved endurance, sprinting technique, and tactical racing strategies won praise from coaches and commentators. The achievement highlights growing interest in professional cycling within India, as improved training camps, sports science monitoring, and nutrition programs support elite racers. Fans expressed excitement across social media, calling the performance a milestone for Indian cycling. Analysts predict that the sport will grow significantly as more young athletes pursue competitive road racing."
+    },
+
+    {
+      "id": 227,
+      "title": "India’s Rowing Team Makes History With World Cup Medal",
+      "category": "sports",
+      "description": "India’s rowing team made history by winning a medal at the global Rowing World Cup. Their strength and synchronization impressed spectators. Coaches praised their consistency. Fans celebrated the achievement widely. Analysts say rowing has bright prospects in India.",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "source": "World Rowing Federation",
+      "content": "India achieved a historic milestone in water sports as the national rowing team captured a medal at the prestigious Rowing World Cup. The crew demonstrated exceptional coordination, stamina, and mental resilience. Coaches praised their consistency in maintaining stroke rhythm throughout the race. Fans celebrated the victory widely, calling it a new chapter for Indian rowing. Sports analysts say investments in rowing academies, lakeside training centers, and Olympic-level equipment are paying off. The team is now preparing for upcoming championships with heightened confidence."
+    },
+
+    {
+      "id": 228,
+      "title": "India’s Boxers Dominate Youth Boxing Championship",
+      "category": "sports",
+      "description": "Indian youth boxers dominated the global championship with multiple golds and silvers. Their aggression and technique impressed judges. Coaches say India’s youth boxing program is maturing. Parents and fans celebrated the victories. Analysts predict future stars among the medalists.",
+      "image": "https://images.unsplash.com/photo-1543746746-1b32a5e4d53f",
+      "source": "AIBA Youth",
+      "content": "India’s young boxing talent shined brightly at the Youth Boxing Championship, where athletes brought home numerous gold and silver medals. Judges praised their aggressive approach, effective footwork, and precise punching combinations. Coaches highlighted the role of improved grassroots programs, nutrition planning, and scientific training regimens. Fans celebrated the victories with pride, while families of medalists expressed joy at the recognition. Analysts believe several medalists have the potential to become future global boxing stars. Youth boxing academies across India are expected to see increased participation following the event."
+    },
+
+    {
+      "id": 229,
+      "title": "India Finishes Strong in Global Triathlon Competition",
+      "category": "sports",
+      "description": "Indian triathletes recorded strong performances at an international triathlon event. Their endurance across swimming, cycling, and running impressed coaches. Fans applauded their grit. The federation plans more training programs. Analysts say India’s triathlon future looks promising.",
+      "image": "https://images.unsplash.com/photo-1543746746-1b32a5e4d53f",
+      "source": "World Triathlon",
+      "content": "Indian triathletes delivered impressive finishes in a major international triathlon event, showcasing endurance across swimming, cycling, and marathon running segments. Coaches praised the athletes’ discipline and consistent training routines. Their improved timings reflect months of altitude conditioning, hydration analysis, and high-performance workouts. Fans applauded the team’s efforts, expressing growing interest in endurance sports nationwide. The federation announced expanded training camps and support systems for upcoming competitions. Analysts say India’s triathlon ecosystem will expand rapidly with younger athletes joining the sport."
+    },
+
+    {
+      "id": 230,
+      "title": "India’s Volleyball Team Qualifies for Continental Championship",
+      "category": "sports",
+      "description": "India’s men’s volleyball team has qualified for the continental championship after a series of strong performances. Players exhibited impressive coordination and blocking skills. Coaches praised the team’s improvement. Fans expressed excitement online. Preparations for the big event begin immediately.",
+      "image": "https://images.unsplash.com/photo-1587304593534-0508555fadb3",
+      "source": "Asian Volleyball Confederation",
+      "content": "India’s volleyball team achieved a major milestone by qualifying for the continental championship after delivering dominant performances in the qualification tournament. The team’s blocking game, attacking spikes, and defensive saves impressed experts. Coaches credited the success to increased fitness training, improved net strategies, and data-driven match analysis. Fans celebrated the qualification online, expressing excitement for the upcoming continental tournament. The team will now begin specialized training under foreign coaches to further enhance skills and teamwork."
+    },
+    {
+      "id": 201,
+      "title": "India Wins T20 Series 3–1",
+      "image": "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a",
+      "description": "India dominates the series with powerful batting.",
+      "source": "ESPN",
+      "content": "India sealed the series with back-to-back victories led by star players..."
+    },
+    {
+      "id": 202,
+      "title": "Football Transfer: Star Player Joins New Club",
+      "image": "https://images.unsplash.com/photo-1522770179533-24471fcdba45",
+      "description": "Biggest transfer this season surprises fans.",
+      "source": "Sky Sports",
+      "content": "In a record-breaking transfer, the superstar striker has joined FC United..."
+    },
+    {
+      "id": 203,
+      "title": "Olympics 2025 Preparation in Full Swing",
+      "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b",
+      "description": "Cities prepare infrastructure for the mega event.",
+      "source": "BBC Sports",
+      "content": "The Olympic committee reports that 85% of venues are ready..."
+    },
+    {
+      "id": 204,
+      "title": "Hockey Team Reaches Finals",
+      "image": "https://images.unsplash.com/photo-1508341591423-4347099e1f19",
+      "description": "India defeats Germany in semi-finals.",
+      "source": "Hockey India",
+      "content": "With a remarkable comeback, India secured their place in the finals..."
+    },
+    {
+      "id": 205,
+      "title": "Indian Wrestler Wins Gold Medal",
+      "description": "Historic victory in the Asian Championship.",
+      "image": "https://images.unsplash.com/photo-1593094755732-4c0878bb4032",
+      "source": "ESPN",
+      "content": "The Indian wrestler secured gold after a stunning final round performance..."
+    },
+    {
+      "id": 206,
+      "title": "Cricket Board Announces New League",
+      "description": "A brand-new T10 format league coming soon.",
+      "image": "https://images.unsplash.com/photo-1600096194534-95cf5f9e67ac",
+      "source": "Cricbuzz",
+      "content": "The fast-paced T10 league will feature players from around the world..."
+    },
+    {
+      "id": 207,
+      "title": "India Wins Chess Championship",
+      "description": "Young Indian grandmaster stuns Europe.",
+      "image": "https://images.unsplash.com/photo-1529692236671-f1ad6cdb35e9",
+      "source": "Chess.com",
+      "content": "The 18-year-old prodigy defeated the reigning champion in an intense final..."
+    },
+    {
+      "id": 208,
+      "title": "Marathon Event Sees Record Participation",
+      "description": "Over 50,000 runners joined the event.",
+      "image": "https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf",
+      "source": "BBC Sports",
+      "content": "The marathon event saw participants from 20+ countries, marking a new record..."
+    }
+  ]
+}

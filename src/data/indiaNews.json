@@ -1,0 +1,71 @@
+{
+  "status": "success",
+  "totalResults": 4,
+  "articles": [
+    
+    {
+      "id": 101,
+      "title": "India Launches New Satellite for Monitoring",
+      "description": "ISRO successfully launched a weather monitoring satellite.",
+      "image": "https://images.unsplash.com/photo-1581091870622-68f3016ac1b5",
+      "source": "ISRO",
+      "content": "ISRO's latest satellite aims to improve climate observation and natural disaster prediction across India..."
+    },
+    {
+      "id": 102,
+      "title": "New Highway Project Approved",
+      "description": "Government approves expressway connecting 6 major cities.",
+      "image": "https://images.unsplash.com/photo-1581091012184-5c1b1a5dc4d7",
+      "source": "Times of India",
+      "content": "The new expressway aims to boost transportation efficiency and reduce travel time drastically..."
+    },
+    {
+      "id": 103,
+      "title": "Education Reform Bill Passed",
+      "description": "Revolutionary education changes introduced for schools.",
+      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7",
+      "source": "NDTV",
+      "content": "The new bill introduces digital tools, flexible learning, and modern curriculum for students..."
+    },
+    {
+      "id": 104,
+      "title": "India Becomes Third Largest Economy",
+      "description": "India overtakes major countries in GDP rankings.",
+      "image": "https://images.unsplash.com/photo-1508385082359-f38ae991e8f2",
+      "source": "Mint",
+      "content": "India's rapid economic growth has pushed it into the top three global economies..."
+    },
+      {
+      "id": 105,
+      "title": "India Announces New Startup Funding Policy",
+      "description": "Government introduces ₹20,000 crore fund for startups.",
+      "image": "https://images.unsplash.com/photo-1521790361543-f645cf042ec4",
+      "source": "Economic Times",
+      "content": "A new startup funding policy has been launched to support budding entrepreneurs and accelerate innovation across sectors..."
+    },
+    {
+      "id": 106,
+      "title": "Record Tourist Footfall in India This Year",
+      "description": "Tourism industry sees massive 32% growth.",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "source": "Hindustan Times",
+      "content": "India recorded the highest tourism numbers this year, driven by cultural festivals and improved travel infrastructure..."
+    },
+    {
+      "id": 107,
+      "title": "Major IT Park Opens in Hyderabad",
+      "description": "South India's largest tech park inaugurated.",
+      "image": "https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0",
+      "source": "Times Now",
+      "content": "The new IT park will generate over 1 lakh tech jobs and host global MNCs..."
+    },
+    {
+      "id": 108,
+      "title": "New Electric Train Launched in India",
+      "description": "India introduces its fastest electric passenger train.",
+      "image": "https://images.unsplash.com/photo-1471090625605-618d86fb4942",
+      "source": "Indian Railways",
+      "content": "The new train has a top speed of 220 kmph, powered by green energy technology..."
+    }
+  ]
+}
